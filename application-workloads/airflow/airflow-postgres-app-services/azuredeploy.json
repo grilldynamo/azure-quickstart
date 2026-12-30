@@ -40,7 +40,7 @@
         },
         "databaseSkuName": {
             "type": "string",
-            "defaultValue": "B_Gen5_1",
+            "defaultValue": "B1ms",
             "allowedValues": [
                 "GP_Gen5_2",
                 "GP_Gen5_4",
@@ -52,7 +52,7 @@
                 "MO_Gen5_8",
                 "MO_Gen5_16",
                 "MO_Gen5_32",
-                "B_Gen5_1",
+                "B1ms",
                 "B_Gen5_2"
             ],
             "metadata": {
@@ -65,9 +65,10 @@
                 102400,
                 51200,
                 10240,
-                5120
+                5120,
+                1024
             ],
-            "defaultValue": 5120,
+            "defaultValue": 1024,
             "metadata": {
                 "description": "Azure database for PostgreSQL Sku Size "
             }
@@ -125,7 +126,7 @@
             "location": "[parameters('location')]",
             "sku": {
                 "Tier": "Standard",
-                "Name": "S1"
+                "Name": "F1"
             },
             "properties": {
                 "name": "[variables('hostingPlanName')]",
